@@ -8,4 +8,4 @@ A small Task/Order Management REST API built with Spring Boot, used for practici
 - MySQL
 
 ## Status
-Work in progress — personal learning project.
+Work in progress — personal learning project. Testing branch protection.
